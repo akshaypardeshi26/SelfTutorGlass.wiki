@@ -32,17 +32,17 @@ User writes the noun in foreign language, and system determines correctness.
 
 ##Technology
 
-[What is Cloud Vision API?] (https://www.youtube.com/watch?v=eve8DkkVdhI)
-[Cloud Vision API] (https://cloud.google.com/vision/?utm_source=google&utm_medium=cpc&utm_campaign=2015-q1-cloud-na-gcp-skws-freetrial-en&gclid=CjwKEAjwtNbABRCsqO7J0_uJxWYSJAAiVo5LtNiGHuwpkjpJ5cQ61KLL2efD6YW6fVB6w4vLK-bwWBoCadPw_wcB)
-[Google Glass SDK/Tools] (https://developers.google.com/glass/develop/gdk/quick-start)
+[What is Cloud Vision API?] (https://www.youtube.com/watch?v=eve8DkkVdhI)  
+[Cloud Vision API] (https://cloud.google.com/vision/?utm_source=google&utm_medium=cpc&utm_campaign=2015-q1-cloud-na-gcp-skws-freetrial-en&gclid=CjwKEAjwtNbABRCsqO7J0_uJxWYSJAAiVo5LtNiGHuwpkjpJ5cQ61KLL2efD6YW6fVB6w4vLK-bwWBoCadPw_wcB)  
+[Google Glass SDK/Tools] (https://developers.google.com/glass/develop/gdk/quick-start)  
 
 ##Team 
 Brandon Lee		
-Betty Louie	
+Betty Louie  	
 Jesse Wang		
-Akshaysingh Pardeshi	
-Joe Manley Gnanasekaran	
-Saurabh Bipin Chandra
+Akshaysingh Pardeshi  	
+Joe Manley Gnanasekaran  	
+Saurabh Bipin Chandra  
 
 
 
