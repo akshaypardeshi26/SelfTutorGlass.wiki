@@ -6,7 +6,7 @@ With the advancement of virtual reality technology, SelfTutorGlass serves to pro
 
 ##Process
 
-Practice/Quiz
+Practice
 
 1. Alphabet (character recognition)  
 Google Glass provides each letter's pronunciation.  
@@ -15,6 +15,34 @@ User writes out the language's basic alphabet, and our system determines correct
 2. Word (character recognition)  
 Google Glass provides an image, the noun(foreign language), pronunciation(foreign language), and the definition(native language).    
 User writes out the word, and our system determines correctness. 
+
+3. Real-time (image recognition)  
+User takes picture of environment and objects in setting will be labelled in foreign language.
+
+Quiz
+
+1. Alphabet (character recognition)  
+User writes entire alphabet, and system determines correctness. 
+
+2. Word (character recognition)  
+Google Glass displays an image and the noun(native language).  
+User writes the noun in foreign language, and system determines correctness. 
+
+3. Real-time (image recognition)
+
+##Technology
+
+[What is Cloud Vision API?] (https://www.youtube.com/watch?v=eve8DkkVdhI)
+[Cloud Vision API] (https://cloud.google.com/vision/?utm_source=google&utm_medium=cpc&utm_campaign=2015-q1-cloud-na-gcp-skws-freetrial-en&gclid=CjwKEAjwtNbABRCsqO7J0_uJxWYSJAAiVo5LtNiGHuwpkjpJ5cQ61KLL2efD6YW6fVB6w4vLK-bwWBoCadPw_wcB)
+[Google Glass SDK/Tools] (https://developers.google.com/glass/develop/gdk/quick-start)
+
+##Team 
+Brandon Lee		
+Betty Louie	
+Jesse Wang		
+Akshaysingh Pardeshi	
+Joe Manley Gnanasekaran	
+Saurabh Bipin Chandra
 
 
 
