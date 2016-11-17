@@ -4,6 +4,8 @@
 ##What is SelfTutorGlass?
 With the advancement of virtual reality technology, SelfTutorGlass serves to provide a seamless VR system for learning new languages. By utilizing Optical Character Recognition (OCR) in conjunction with the Google Glass interface, we provide an immersive language learning experience. Uninhibited by external or unwieldy devices, users can simply write characters or words, and our system will determine the correctness of their writing. In addition to character recognition, our system utilizes image recognition via Google Vision to provide real-time language practice through real-world objects. SelfTutorGlass also provides a preset multi-step language learning program to guide the user along the language learning process. 
 
+##Presentation Link
+https://docs.google.com/presentation/d/133nxUnmUYXWaNWx3aCLU08-MbPdwJb1kSwZR2drpclk/edit#slide=id.g191b7bfd36_0_85
 ##Process
 
 Practice
@@ -43,7 +45,6 @@ Jesse Wang
 Akshaysingh Pardeshi  	
 Joe Manley Gnanasekaran  	
 Saurabh Bipin Chandra  
-
 
 
 
