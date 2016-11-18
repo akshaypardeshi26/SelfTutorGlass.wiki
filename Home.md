@@ -46,5 +46,9 @@ Akshaysingh Pardeshi
 Joe Manley Gnanasekaran  	
 Saurabh Bipin Chandra  
 
+##References
+OpenCV on Android Studio
+http://stackoverflow.com/questions/27406303/opencv-in-android-studio
+
 
 
